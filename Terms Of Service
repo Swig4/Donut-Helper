@@ -21,17 +21,14 @@ Last Updated: 11/15/2025
 * User IDs
 * Server IDs
 * Command usage
-* Tracking or configuration data
 
 The Bot does not collect or store sensitive personal information.
 
 4.1 How Data Is Used
 Collected data is used solely to provide bot functions such as:
 
-* Saving server settings
 * Tracking features
 * Command functionality
-* Moderation logs (if enabled)
 
 4.2 Data Removal
 Server owners may request deletion of their server’s stored data by contacting the developer through the support server or direct message.
